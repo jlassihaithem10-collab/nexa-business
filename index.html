@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="NEXA BUSINESS, marque de GROUPE NEXA : applications web et mobiles, logiciels de gestion, ERP, CRM, bases de données et cloud. Think. Innovate. Build.">
+<meta name="theme-color" content="#041a23">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NEXA BUSINESS">
+<meta property="og:title" content="NEXA BUSINESS | Logiciels et solutions digitales">
+<meta property="og:description" content="Applications web et mobiles, ERP, CRM, bases de données et cloud pour les entreprises.">
+<meta property="og:locale" content="fr_FR"><meta property="og:locale:alternate" content="ar_TN"><meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<title>NEXA BUSINESS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a confident studio website for a software brand, bold but precise
+   IDEA a software stack being built layer by layer: Think. Innovate. Build.
+   PICTURE an isometric stack (data, cloud, ERP/CRM, apps) that separates as you scroll, blue signals rising through it
+   COLOUR navy #06222e base, electric blue #2563ff primary, cyan #22d3ee secondary, amber #ffb020 sparing highlight; dark hero with blue-cyan glow, ice #dff1f7 ground below, ink #06222e, electric blue #2563ff accent; ink bands for SYN0X and contact
+   TYPE Space Grotesk 500/700 display + Inter text; Cairo for Arabic
+   LAYOUT laptop: title and actions left, stack right; phone: title, stack, actions stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#041a23);--ice:light-dark(#dff1f7,#06222e);--ink:light-dark(#06222e,#e3f3f8);--mut:light-dark(#3b5965,#9dbcc8);--line:light-dark(#c3dce5,#17414f);--card:light-dark(#ffffff,#0a2c3a);--pink:#2563ff;--cy:light-dark(#0891b2,#22d3ee);--am:#ffb020;--deep:#06222e;--fd:"Space Grotesk",system-ui,sans-serif;--ft:Inter,system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+html[lang=ar]{--fd:Cairo,"Space Grotesk",sans-serif;--ft:Cairo,Inter,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--ft);overflow-x:clip}
+img,svg{max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--fd);font-weight:700;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
+html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3{letter-spacing:0;line-height:1.3}
+h2{font-size:clamp(32px,4.4vw,52px)}
+h3{font-size:21px;line-height:1.2}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(56px,8vw,112px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.lead{font-size:17px;color:var(--mut);max-width:62ch}
+.note{font-size:13px;color:var(--mut)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;border:2px solid var(--ink);font:600 16px var(--ft);text-decoration:none;cursor:pointer;background:transparent;color:var(--ink);transition:transform .25s,background .25s,color .25s}
+.btn.pri{background:var(--pink);border-color:var(--pink);color:#fff}
+.btn:hover{transform:translateY(-2px)}
+.btn.pri{position:relative;overflow:hidden}
+.btn.pri::after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);transition:left .6s}
+.btn.pri:hover::after{left:120%}
+.btn:active{transform:scale(.97)}
+.cd svg{transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.cd:hover svg{transform:rotate(-6deg) scale(1.08)}
+nav.links a.act{background:var(--ice);color:#7fd8ea}
+.fab{position:fixed;inset-inline-end:max(16px,2vw);bottom:max(16px,2vw);z-index:55;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+html[dir=rtl] .fab{align-items:flex-start}
+.wa{display:flex;align-items:center;gap:10px;min-height:56px;padding:0 18px 0 14px;border-radius:999px;background:#25d366;color:#05301a;text-decoration:none;font-weight:600;font-size:15px;box-shadow:0 12px 30px -10px rgba(0,0,0,.45);transition:transform .25s}
+.wa:hover{transform:translateY(-3px)}
+.wa svg{width:28px;height:28px;flex:none}
+.wa small{display:block;font-size:11.5px;font-weight:500;opacity:.8}
+.wa::before{content:"";position:absolute;inset:0;border-radius:999px;border:2px solid #25d366;animation:ring 2.4s ease-out infinite;pointer-events:none}
+.wa{position:relative}
+@keyframes ring{from{transform:scale(1);opacity:.8}to{transform:scale(1.35);opacity:0}}
+#up{width:48px;height:48px;border-radius:50%;border:0;background:#06222e;color:#e3f3f8;cursor:pointer;opacity:0;transform:translateY(10px);pointer-events:none;transition:opacity .3s,transform .3s;box-shadow:0 10px 24px -10px rgba(0,0,0,.5)}
+#up.on{opacity:1;transform:none;pointer-events:auto}
+.work{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.wk{border:2px dashed var(--line);border-radius:22px;padding:14px;background:var(--card);transition:border-color .3s,transform .35s}
+.wk:hover{border-color:#22d3ee;transform:translateY(-4px)}
+.wk .ph{aspect-ratio:16/10;border-radius:14px;background:linear-gradient(135deg,#0b2c3a,#06222e);position:relative;overflow:hidden;display:grid;place-items:center}
+.wk .ph::before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(127,216,234,.16) 50%,transparent 70%);background-size:220% 100%;animation:sh 2.6s linear infinite}
+@keyframes sh{from{background-position:120% 0}to{background-position:-120% 0}}
+.wk .ph svg{width:64%;opacity:.9}
+.wk h3{font-size:18px;margin:16px 4px 4px}
+.wk p{margin:0 4px 6px;color:var(--mut);font-size:14.5px}
+.wk .k{display:inline-block;margin:0 4px;font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--ice);color:var(--cy)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 26px}
+.chips span{padding:8px 14px;border-radius:999px;border:1.5px solid #23566a;font-size:14px;transition:border-color .25s,background .25s}
+.chips span:hover{border-color:#22d3ee;background:rgba(34,211,238,.08)}
+.syn .acts{margin:0 0 18px}
+.syn .btn{color:#e3f3f8;border-color:#e3f3f8}
+.syn .btn.pri{color:#fff;border-color:var(--pink)}
+.btn.pri:hover{background:#1a4fe0}
+.btn:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+/* progress + header */
+#prog{position:fixed;top:0;left:0;height:3px;width:100%;background:linear-gradient(90deg,#2563ff,#22d3ee 60%,#ffb020);transform-origin:0 50%;transform:scaleX(0);z-index:60}
+html[dir=rtl] #prog{transform-origin:100% 50%}
+header{position:fixed;inset:0 0 auto;z-index:50;color:#e3f3f8;--ink:#e3f3f8;--bg:#041a23;--line:#1d4a5a;--ice:#0e3445;padding:14px max(5vw,16px);transition:background .3s,box-shadow .3s,padding .3s}
+header.on{background:rgba(4,26,35,.82);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line);padding-block:8px}
+.hd{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:20px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 19px var(--fd);letter-spacing:-.01em;white-space:nowrap}
+.logo small{font:500 13px var(--ft);color:var(--mut);letter-spacing:0}
+nav.links{display:flex;gap:4px;margin-inline-start:auto}
+nav.links a{padding:10px 12px;border-radius:999px;text-decoration:none;font-weight:500;font-size:15px}
+nav.links a:hover{background:var(--ice)}
+.lang{display:flex;border:1.5px solid var(--line);border-radius:999px;padding:3px}
+.lang button{min-width:40px;min-height:36px;border:0;border-radius:999px;background:none;color:var(--ink);font:600 13px var(--ft);cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#menu{display:none;min-height:44px;min-width:44px;border-radius:999px;border:1.5px solid var(--line);background:none;color:var(--ink);cursor:pointer}
+/* hero */
+.hero{--ink:#eef8fb;--mut:#a3c1cc;--line:#1d4a5a;--bg:#041a23;color:var(--ink);background:radial-gradient(60% 70% at 78% 45%,rgba(37,99,255,.28),transparent 70%),radial-gradient(40% 50% at 10% 0%,rgba(34,211,238,.16),transparent 70%),#041a23;padding-top:clamp(110px,13vw,150px);padding-bottom:clamp(40px,5vw,72px);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(127,166,255,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(127,166,255,.08) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(70% 70% at 60% 40%,#000,transparent);mask-image:radial-gradient(70% 70% at 60% 40%,#000,transparent);pointer-events:none}
+.hgrid{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(40px,6.2vw,80px)}
+.hero .lead{margin-top:22px;color:var(--mut);font-size:clamp(17px,1.5vw,19px)}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.sig{margin-top:40px;display:flex;flex-wrap:wrap;gap:8px 22px;font:500 clamp(18px,2vw,24px) var(--fd)}
+.sig span{display:inline-flex;align-items:center;gap:10px}
+.sig span::before{content:"";width:10px;height:10px;background:var(--pink);transform:rotate(45deg)}
+.sig span:nth-child(2)::before{background:#22d3ee}
+.sig span:nth-child(3)::before{background:#ffb020}
+.stack{position:relative}
+.stack svg{display:block;width:100%;height:auto;max-height:620px;transition:transform .5s cubic-bezier(.2,.8,.2,1);transform:perspective(1200px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
+.stack::before{content:"";position:absolute;left:15%;right:15%;top:20%;bottom:25%;background:radial-gradient(circle at 40% 40%,#2563ff,#22d3ee 70%);opacity:.35;filter:blur(70px);border-radius:50%;pointer-events:none}
+.ly>g{transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.ly .face{transition:fill .3s}
+.ly.hi .top{fill:#2563ff}
+.legend{list-style:none;margin:6px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 18px}
+.legend li{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:500;padding:6px 0;cursor:default}
+.legend i{width:14px;height:14px;flex:none;transform:rotate(45deg);border:1.5px solid #22d3ee;background:#0f3a4d}
+.legend li:first-child i{background:linear-gradient(135deg,#2563ff,#22d3ee);border-color:#22d3ee}
+.pulse{animation:rise 4.5s linear infinite}
+@keyframes rise{from{transform:translateY(0);opacity:0}12%{opacity:1}80%{opacity:1}to{transform:translateY(-470px);opacity:0}}
+@keyframes drop{from{opacity:0;transform:translateY(-60px)}}
+/* marquee */
+.mq{background:var(--deep);color:#e3f3f8;overflow:hidden;padding:18px 0;border-block:1px solid #17414f}
+.mq div{display:flex;gap:48px;width:max-content;animation:slide 38s linear infinite;font:500 clamp(20px,2.4vw,30px) var(--fd);white-space:nowrap}
+.mq span{display:inline-flex;align-items:center;gap:48px}
+.mq span::after{content:"";width:12px;height:12px;background:var(--pink);transform:rotate(45deg)}
+.mq span:nth-child(3n+2)::after{background:#22d3ee}
+.mq span:nth-child(3n)::after{background:#ffb020}
+html[dir=rtl] .mq div{animation-name:slider}
+@keyframes slide{to{transform:translateX(-50%)}}
+@keyframes slider{to{transform:translateX(50%)}}
+/* section heads */
+.sh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 56px;align-items:end;margin-bottom:clamp(32px,4vw,56px)}
+/* services */
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.cd{position:relative;background:var(--card);border:1.5px solid var(--line);border-radius:22px;padding:28px;overflow:hidden;transition:transform .35s,border-color .35s}
+.cd::before{content:"";position:absolute;inset:0;background:radial-gradient(380px circle at var(--x,50%) var(--y,0%),color-mix(in srgb,#22d3ee 20%,transparent),transparent 60%);opacity:0;transition:opacity .35s;pointer-events:none}
+.cd:hover{transform:translateY(-6px);border-color:var(--pink)}
+.cd:hover::before{opacity:1}
+.cd svg{width:48px;height:48px;margin-bottom:22px}
+.cd h3{margin-bottom:10px}
+.cd p{color:var(--mut);font-size:15.5px}
+/* syn0x */
+.syn{background:var(--deep);color:#e3f3f8;--mut:#9dbcc8;--line:#17414f}
+.sgrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px);align-items:center}
+.syn .tag{display:inline-block;padding:6px 14px;border-radius:999px;background:#ffb020;color:#06222e;font-weight:600;font-size:14px;margin-bottom:22px}
+.feat{list-style:none;padding:0;margin:28px 0;display:grid;gap:14px}
+.feat li{display:flex;gap:14px;align-items:flex-start}
+.feat li::before{content:"";flex:none;margin-top:8px;width:10px;height:10px;background:#22d3ee;transform:rotate(45deg)}
+.feat b{display:block;font-family:var(--fd);font-size:18px}
+.feat span{color:var(--mut);font-size:15px}
+.pos{background:#0e3445;border:1.5px solid #23566a;border-radius:28px;padding:14px;box-shadow:0 40px 80px -40px #000}
+.scr{background:#f4fbfd;color:#06222e;border-radius:16px;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);overflow:hidden;min-height:380px;direction:ltr}
+.pl{padding:16px}
+.bar{display:flex;justify-content:space-between;align-items:center;font:700 15px var(--fd);margin-bottom:12px}
+.bar em{font:500 12px var(--ft);color:#3b5965;font-style:normal}
+.cats{display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap}
+.cats span{font-size:13px;padding:5px 10px;border-radius:999px;background:#dff1f7}
+.cats span:first-child{background:#06222e;color:#fff}
+.items{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.items button{border:1.5px solid #c3dce5;background:#fff;border-radius:12px;padding:12px 8px;min-height:78px;text-align:left;cursor:pointer;font:500 13px var(--ft);color:#06222e;display:flex;flex-direction:column;justify-content:space-between;transition:transform .15s,border-color .15s}
+.items button:hover{border-color:#2563ff}
+.items button:active{transform:scale(.96)}
+.items b{font:700 14px var(--fd);white-space:nowrap}
+.tk{background:#06222e;color:#e3f3f8;padding:16px;display:flex;flex-direction:column}
+.tk h4{margin:0 0 10px;font:700 15px var(--fd)}
+.tk ul{list-style:none;margin:0;padding:0;flex:1;font-size:13px}
+.tk li{display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-bottom:1px dashed #23566a;animation:pop .3s}
+.tk li span:last-child{white-space:nowrap}
+@keyframes pop{from{opacity:0;transform:translateX(10px)}}
+.tot{display:flex;justify-content:space-between;align-items:baseline;margin:12px 0;font:700 22px var(--fd)}
+.tot span{color:#ffb020}
+.tot small{font:500 13px var(--ft)}
+.tk button{min-height:44px;border:0;border-radius:10px;background:#2563ff;color:#fff;font:600 14px var(--ft);cursor:pointer}
+.tk .clr{background:none;color:#9dbcc8;min-height:36px;margin-top:4px;text-decoration:underline}
+/* method */
+.meth{background:var(--ice)}
+.steps{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;padding-top:44px}
+.rail{position:absolute;top:10px;left:0;right:0;height:4px;background:var(--line);border-radius:4px}
+.rail i{position:absolute;inset:0;background:linear-gradient(90deg,#2563ff,#22d3ee,#ffb020);border-radius:4px;transform-origin:0 50%;transform:scaleX(var(--p,0))}
+html[dir=rtl] .rail i{transform-origin:100% 50%}
+.st{position:relative}
+.st::before{content:"";position:absolute;top:-42px;inset-inline-start:0;width:20px;height:20px;background:var(--bg);border:4px solid var(--pink);transform:rotate(45deg)}
+.st .w{font:700 clamp(36px,4.2vw,56px) var(--fd);letter-spacing:-.03em;color:var(--pink);direction:ltr;text-align:start}
+.st h3{margin:6px 0 12px}
+.st:nth-child(3) .w{color:var(--cy)}
+.st:nth-child(3)::before{border-color:#22d3ee}
+.st:nth-child(4)::before{border-color:#ffb020}
+.st ul{margin:0;padding-inline-start:18px;color:var(--mut)}
+.st li{margin:6px 0}
+/* principles */
+.pr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:2px solid var(--ink)}
+.pr div{padding:26px 22px 8px 0;border-inline-end:1px solid var(--line);padding-inline-start:22px}
+.pr div:first-child{padding-inline-start:0}
+.pr div:last-child{border:0}
+.pr h3{font-size:19px;margin-bottom:8px}
+.pr p{color:var(--mut);font-size:15px}
+/* ecosystem */
+.eco{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(32px,5vw,72px);align-items:center}
+.orb{position:relative;aspect-ratio:1;max-width:460px;width:100%;margin:0 auto}
+.orb svg{width:100%;height:100%}
+.orb .spin{transform-origin:200px 200px;animation:turn 60s linear infinite}
+@keyframes turn{to{transform:rotate(360deg)}}
+.brands{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.br{padding:22px;border-radius:18px;border:1.5px solid var(--line);background:var(--card)}
+.br.me{background:linear-gradient(135deg,#2563ff,#1546d6);border-color:#2563ff;color:#fff}
+.br.me p{color:#fff}
+.br h3{font-size:18px;margin-bottom:6px}
+.br p{font-size:14.5px;color:var(--mut)}
+/* contact */
+.ct{background:var(--deep);color:#e3f3f8;--mut:#9dbcc8;--line:#23566a}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px)}
+.ct h2{font-size:clamp(40px,5.6vw,72px)}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+label{display:grid;gap:6px;font-size:14px;font-weight:500}
+label.full,form .full{grid-column:1/-1}
+input,select,textarea{font:16px var(--ft);color:#06222e;background:#f4fbfd;border:1.5px solid #23566a;border-radius:12px;padding:12px 14px;min-height:48px;width:100%}
+textarea{min-height:120px;resize:vertical}
+#ok{grid-column:1/-1;padding:14px 16px;border-radius:12px;background:#0e3445;border:1.5px solid var(--pink);display:none}
+#ok.show{display:block;animation:pop .4s}
+footer{background:#041a23;color:#9dbcc8;padding:28px max(5vw,16px);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer b{color:#e3f3f8;font-family:var(--fd)}
+/* reveal */
+.js .rv{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+.js .ly{animation:drop 1s cubic-bezier(.2,.8,.2,1) backwards}
+@media(max-width:980px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}.pr{grid-template-columns:repeat(2,minmax(0,1fr))}.pr div:nth-child(2){border:0}.pr div:nth-child(3){padding-inline-start:0}}
+@media(max-width:860px){nav.links{display:none;position:absolute;top:100%;left:16px;right:16px;flex-direction:column;background:var(--bg);border:1.5px solid var(--line);border-radius:18px;padding:8px}nav.links.open{display:flex}#menu{display:block;margin-inline-start:auto}.lang{margin-inline-start:0}.hgrid,.sgrid,.eco,.cgrid,.sh{grid-template-columns:minmax(0,1fr)}.stack{max-width:520px;margin:0 auto;width:100%}.hl{display:contents}.hero h1{order:1}.stack{order:2}.hero .lead{order:3;margin-top:0}.acts{order:4;margin-top:0}.hero .sig{order:5;margin-top:0}.hgrid{gap:22px}nav.links{background:#06222e}}
+@media(max-width:860px){.work{grid-template-columns:repeat(2,minmax(0,1fr))}.wk:nth-child(3){display:none}}
+@media(max-width:600px){.wa span{display:none}.wa{padding:0;width:56px;justify-content:center}.work{grid-template-columns:minmax(0,1fr)}.wk:nth-child(3){display:block}.svc,.brands,.steps,.pr{grid-template-columns:minmax(0,1fr)}.pr div{padding-inline-start:0;border:0;border-bottom:1px solid var(--line);padding-bottom:20px}.steps{padding-top:0;padding-inline-start:40px}.rail{top:0;bottom:0;left:auto;inset-inline-start:8px;right:auto;width:4px;height:auto}.rail i{transform-origin:50% 0;transform:scaleY(var(--p,0))}html[dir=rtl] .rail i{transform-origin:50% 0}.st::before{top:4px;inset-inline-start:-40px}form{grid-template-columns:minmax(0,1fr)}.scr{grid-template-columns:minmax(0,1fr)}.items{grid-template-columns:repeat(2,minmax(0,1fr))}.logo small{display:none}.logo{font-size:16px;gap:8px}.logo svg{width:28px;height:28px}.lang button{min-width:34px}.hd{gap:8px}.acts .btn{flex:1 1 100%;justify-content:center}.stack{max-width:380px}.legend li{font-size:13px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div id="prog"></div>
+<header id="hd">
+ <div class="hd">
+  <a class="logo" href="#top" aria-label="NEXA BUSINESS">
+   <svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3 37 12 20 21 3 12Z" fill="#2563ff"/><path d="M3 18 20 27 37 18 37 22 20 31 3 22Z" fill="currentColor" opacity=".55"/><path d="M3 26 20 35 37 26 37 30 20 39 3 30Z" fill="currentColor"/></svg>
+   <span>NEXA BUSINESS <small>· GROUPE NEXA</small></span>
+  </a>
+  <nav class="links" id="nav">
+   <a href="#services" data-t="n1">Services</a>
+   <a href="#synox" data-t="n2">SYN0X</a>
+   <a href="#methode" data-t="n3">Méthode</a>
+   <a href="#groupe" data-t="n4">Groupe</a>
+   <a href="#contact" data-t="n5">Contact</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Langue">
+   <button data-l="fr" aria-pressed="true">FR</button><button data-l="ar" aria-pressed="false">ع</button><button data-l="en" aria-pressed="false">EN</button>
+  </div>
+  <button id="menu" aria-label="Menu" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M3 6h14M3 14h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero band">
+ <div class="wrap hgrid">
+  <div class="hl">
+   <h1 class="rv" data-t="h1">Des logiciels qui font tourner votre entreprise.</h1>
+   <p class="lead rv" style="--d:.1s" data-t="hp">Applications web et mobiles, ERP, CRM, bases de données et cloud : NEXA BUSINESS conçoit et développe les outils numériques dont votre activité a besoin, de l'idée au déploiement.</p>
+   <div class="acts rv" style="--d:.2s">
+    <a class="btn pri" href="#contact"><span data-t="b1">Discuter de votre projet</span><svg width="18" height="18" viewBox="0 0 18 18" class="ar"><path d="M3 9h11M10 5l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    <a class="btn" href="#services" data-t="b2">Voir nos services</a>
+   </div>
+   <div class="sig rv" style="--d:.3s"><span dir="ltr">Think.</span><span dir="ltr">Innovate.</span><span dir="ltr">Build.</span></div>
+  </div>
+  <div class="stack">
+   <svg id="stk" viewBox="0 -60 600 640" role="img" aria-label="Pile logicielle : bases de données, cloud, ERP et CRM, applications"></svg>
+   <ul class="legend" id="lg">
+    <li data-i="3"><i></i><span data-t="l4">Applications web et mobiles</span></li>
+    <li data-i="2"><i></i><span data-t="l3">ERP et CRM</span></li>
+    <li data-i="1"><i></i><span data-t="l2">Cloud et intégrations</span></li>
+    <li data-i="0"><i></i><span data-t="l1">Bases de données</span></li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<div class="mq" aria-hidden="true"><div id="mq"></div></div>
+
+<section class="band" id="services">
+ <div class="wrap">
+  <div class="sh">
+   <h2 class="rv" data-t="sT">Tout ce qu'il faut pour digitaliser votre activité</h2>
+   <p class="lead rv" style="--d:.1s" data-t="sP">Une seule équipe pour concevoir, développer et faire évoluer vos outils, du premier atelier jusqu'au support après la mise en ligne.</p>
+  </div>
+  <div class="svc" id="svc"></div>
+ </div>
+</section>
+
+<section class="band syn" id="synox">
+ <div class="wrap sgrid">
+  <div>
+   <span class="tag rv" data-t="yTag">Produit phare</span>
+   <h2 class="rv" data-t="yT">SYN0X POS, la caisse intelligente des commerces tunisiens</h2>
+   <p class="lead rv" style="--d:.1s;margin-top:18px" data-t="yP">Développé au sein de NEXA BUSINESS, SYN0X POS est un logiciel de caisse qui fonctionne sur tablette ou sur caisse enregistreuse, pensé pour les commerces tunisiens.</p>
+   <ul class="feat">
+    <li class="rv" style="--d:.15s"><div><b data-t="f1">Sur tablette ou caisse</b><span data-t="f1p">Utilisez le matériel que vous avez déjà.</span></div></li>
+    <li class="rv" style="--d:.2s"><div><b data-t="f2">Fonctionne sans Internet</b><span data-t="f2p">Continuez à encaisser même quand la connexion coupe.</span></div></li>
+    <li class="rv" style="--d:.25s"><div><b data-t="f3">À partir de 1 DT par jour</b><span data-t="f3p">Un tarif accessible pour les petits commerces.</span></div></li>
+   </ul>
+   <p class="note rv" style="margin-bottom:10px" data-t="yW">Pensé pour</p>
+   <div class="chips rv"><span data-t="c1">Snacks et fast-food</span><span data-t="c2">Pizzerias</span><span data-t="c3">Cafés et restaurants</span><span data-t="c4">Kiosques</span></div>
+   <div class="acts rv"><a class="btn pri" href="https://jlassihaithem10-collab.github.io/synox-app/site/" target="_blank" rel="noopener"><span data-t="yS">Visiter le site SYN0X POS</span><svg width="16" height="16" viewBox="0 0 16 16"><path d="M5 3h8v8M13 3 4 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a><a class="btn" href="#contact" id="demo"><span data-t="yC">Demander une démo</span></a></div>
+   <p class="note rv" data-t="yN">Informations issues du site SYN0X POS. L'écran ci-contre est une démo illustrative : touchez les produits pour l'essayer.</p>
+  </div>
+  <div class="pos rv" style="--d:.15s">
+   <div class="scr">
+    <div class="pl">
+     <div class="bar">SYN0X POS <em>Caisse 1 · démo</em></div>
+     <div class="cats"><span>Boissons</span><span>Viennoiseries</span><span>Desserts</span></div>
+     <div class="items" id="items"></div>
+    </div>
+    <div class="tk">
+     <h4>Ticket</h4>
+     <ul id="tk"></ul>
+     <div class="tot"><small>Total</small><span id="tot">0,000 DT</span></div>
+     <button type="button" id="pay">Encaisser</button>
+     <button type="button" class="clr" id="clr">Vider le ticket</button>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="realisations">
+ <div class="wrap">
+  <div class="sh">
+   <h2 class="rv" data-t="wT">Nos réalisations</h2>
+   <p class="lead rv" style="--d:.1s" data-t="wP">Cette section présentera les projets livrés par NEXA BUSINESS : le contexte, la solution mise en place et ce qu'elle a changé pour chaque client.</p>
+  </div>
+  <div class="work"><article class="wk rv" style="--d:0.0s"><div class="ph"><svg viewBox="0 0 200 120" aria-hidden="true"><rect x="10" y="10" width="180" height="100" rx="8" fill="none" stroke="#2c6a80" stroke-width="2"/><rect x="10" y="10" width="180" height="16" rx="8" fill="#123f52"/><rect x="22" y="38" width="70" height="10" rx="5" fill="#1d5a70"/><rect x="22" y="56" width="110" height="8" rx="4" fill="#164a60"/><rect x="22" y="70" width="90" height="8" rx="4" fill="#164a60"/><rect x="140" y="38" width="38" height="58" rx="6" fill="none" stroke="#2563ff" stroke-width="2"/></svg></div><h3 data-t="wE">Projet à venir</h3><p data-t="wE2">Étude de cas à publier après validation client.</p><span class="k" data-t="wk1">Application web</span></article><article class="wk rv" style="--d:0.1s"><div class="ph"><svg viewBox="0 0 200 120" aria-hidden="true"><rect x="10" y="10" width="180" height="100" rx="8" fill="none" stroke="#2c6a80" stroke-width="2"/><rect x="10" y="10" width="180" height="16" rx="8" fill="#123f52"/><rect x="22" y="38" width="70" height="10" rx="5" fill="#1d5a70"/><rect x="22" y="56" width="110" height="8" rx="4" fill="#164a60"/><rect x="22" y="70" width="90" height="8" rx="4" fill="#164a60"/><rect x="140" y="38" width="38" height="58" rx="6" fill="none" stroke="#22d3ee" stroke-width="2"/></svg></div><h3 data-t="wE">Projet à venir</h3><p data-t="wE2">Étude de cas à publier après validation client.</p><span class="k" data-t="wk2">ERP / CRM</span></article><article class="wk rv" style="--d:0.2s"><div class="ph"><svg viewBox="0 0 200 120" aria-hidden="true"><rect x="10" y="10" width="180" height="100" rx="8" fill="none" stroke="#2c6a80" stroke-width="2"/><rect x="10" y="10" width="180" height="16" rx="8" fill="#123f52"/><rect x="22" y="38" width="70" height="10" rx="5" fill="#1d5a70"/><rect x="22" y="56" width="110" height="8" rx="4" fill="#164a60"/><rect x="22" y="70" width="90" height="8" rx="4" fill="#164a60"/><rect x="140" y="38" width="38" height="58" rx="6" fill="none" stroke="#ffb020" stroke-width="2"/></svg></div><h3 data-t="wE">Projet à venir</h3><p data-t="wE2">Étude de cas à publier après validation client.</p><span class="k" data-t="wk3">Application mobile</span></article></div>
+  <p class="note rv" style="margin-top:18px" data-t="wN">Emplacements réservés : aucun projet n'est affiché tant que les cas clients ne sont pas validés.</p>
+ </div>
+</section>
+
+<section class="band meth" id="methode">
+ <div class="wrap">
+  <div class="sh">
+   <h2 class="rv" data-t="mT">Notre méthode en trois temps</h2>
+   <p class="lead rv" style="--d:.1s" data-t="mP">Notre signature, Think. Innovate. Build., est aussi notre façon de travailler : comprendre avant de concevoir, valider avant de construire.</p>
+  </div>
+  <div class="steps" id="steps">
+   <div class="rail"><i id="rail"></i></div>
+   <div class="st rv"><div class="w">Think.</div><h3 data-t="m1">Comprendre</h3><ul><li data-t="m1a">Ateliers avec vos équipes</li><li data-t="m1b">Analyse des besoins et des processus</li><li data-t="m1c">Cadrage du périmètre, du planning et du budget</li></ul></div>
+   <div class="st rv" style="--d:.15s"><div class="w">Innovate.</div><h3 data-t="m2">Concevoir</h3><ul><li data-t="m2a">Architecture technique adaptée</li><li data-t="m2b">Maquettes et prototypes interactifs</li><li data-t="m2c">Validation avec les futurs utilisateurs</li></ul></div>
+   <div class="st rv" style="--d:.3s"><div class="w">Build.</div><h3 data-t="m3">Livrer</h3><ul><li data-t="m3a">Développement par itérations courtes</li><li data-t="m3b">Tests, mise en production et formation</li><li data-t="m3c">Maintenance et évolutions</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <h2 class="rv" style="margin-bottom:36px" data-t="pT">Nos engagements</h2>
+  <div class="pr">
+   <div class="rv"><h3 data-t="p1">Sur mesure</h3><p data-t="p1p">Des outils construits autour de vos processus, pas l'inverse.</p></div>
+   <div class="rv" style="--d:.1s"><h3 data-t="p2">Évolutif</h3><p data-t="p2p">Une architecture qui grandit avec votre entreprise.</p></div>
+   <div class="rv" style="--d:.2s"><h3 data-t="p3">Données protégées</h3><p data-t="p3p">Sauvegardes, droits d'accès et bonnes pratiques de sécurité.</p></div>
+   <div class="rv" style="--d:.3s"><h3 data-t="p4">Accompagnement</h3><p data-t="p4p">Formation de vos équipes et support après la livraison.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="groupe" style="background:var(--ice)">
+ <div class="wrap eco">
+  <div class="orb rv">
+   <svg viewBox="0 0 400 400" aria-hidden="true">
+    <circle cx="200" cy="200" r="150" fill="none" stroke="var(--line)" stroke-width="2"/>
+    <circle cx="200" cy="200" r="95" fill="none" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="4 8"/>
+    <g class="spin" id="spin"></g>
+    <circle cx="200" cy="200" r="58" fill="var(--deep)"/>
+    <text x="200" y="196" text-anchor="middle" fill="#fff" font-family="Space Grotesk" font-weight="700" font-size="17">GROUPE</text>
+    <text x="200" y="216" text-anchor="middle" fill="#7fa6ff" font-family="Space Grotesk" font-weight="700" font-size="17">NEXA</text>
+   </svg>
+  </div>
+  <div>
+   <h2 class="rv" data-t="gT">Une marque de GROUPE NEXA</h2>
+   <p class="lead rv" style="--d:.1s;margin:18px 0 28px" data-t="gP">NEXA BUSINESS fait partie de GROUPE NEXA, aux côtés de marques sœurs spécialisées. Chacune garde son métier ; ensemble, elles couvrent tout le parcours numérique d'une entreprise.</p>
+   <div class="brands">
+    <div class="br me rv"><h3>NEXA BUSINESS</h3><p data-t="g1">Logiciels, applications, ERP/CRM, données et cloud.</p></div>
+    <div class="br rv" style="--d:.1s"><h3>ALITA PROD</h3><p data-t="g2">Branding, design, photo, vidéo et réseaux sociaux.</p></div>
+    <div class="br rv" style="--d:.2s"><h3>NEXORA</h3><p data-t="g3">E-commerce et marketplace multi-vendeurs.</p></div>
+    <div class="br rv" style="--d:.3s"><h3>NEXA TECH</h3><p data-t="g4">Matériel informatique, installation, réseaux et support.</p></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band ct" id="contact">
+ <div class="wrap cgrid">
+  <div>
+   <h2 class="rv" data-t="cT">Parlons de votre projet.</h2>
+   <p class="lead rv" style="--d:.1s;margin-top:20px" data-t="cP">Décrivez votre besoin en quelques lignes : nous revenons vers vous pour un premier échange et une proposition adaptée.</p>
+   <div class="sig rv" style="--d:.2s"><span dir="ltr">Think.</span><span dir="ltr">Innovate.</span><span dir="ltr">Build.</span></div>
+   <p class="note rv" style="margin-top:28px" data-t="cN">WhatsApp : +216 29 495 848. Email et adresse officiels à ajouter. Ce formulaire est une démonstration et n'envoie pas encore de message.</p>
+  </div>
+  <form id="f" class="rv" style="--d:.15s" novalidate>
+   <label><span data-t="fN">Nom complet</span><input id="fn" name="name" required autocomplete="name"></label>
+   <label><span data-t="fC">Entreprise</span><input id="fc" name="company" autocomplete="organization"></label>
+   <label><span data-t="fE">Email</span><input id="fe" name="email" type="email" required autocomplete="email"></label>
+   <label><span data-t="fT">Téléphone</span><input id="ft" name="phone" type="tel" autocomplete="tel"></label>
+   <label class="full"><span data-t="fB">Votre besoin</span>
+    <select id="fb" name="need"><option data-t="o1">Application web</option><option data-t="o2">Application mobile</option><option data-t="o3">ERP / CRM</option><option data-t="o4">Logiciel de gestion</option><option>SYN0X</option><option data-t="o5">Autre</option></select></label>
+   <label class="full"><span data-t="fM">Message</span><textarea id="fm" name="message"></textarea></label>
+   <div class="full"><button class="btn pri" type="submit"><span data-t="fS">Envoyer la demande</span></button></div>
+   <div id="ok" role="status"></div>
+  </form>
+ </div>
+</section>
+</main>
+<div class="fab">
+ <button id="up" type="button" aria-label="Haut de page"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M10 15V5M5 9l5-5 5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+ <a class="wa" href="https://wa.me/21629495848?text=Bonjour%20NEXA%20BUSINESS" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3z" fill="#fff"/><path d="M16 5.2a10.8 10.8 0 0 0-9.2 16.5l.3.5-1.1 4 4.1-1.1.5.3A10.8 10.8 0 1 0 16 5.2z" fill="#25d366"/><path d="M12.2 10.3c-.3-.6-.5-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.4-1.2 1.2-1.2 2.9s1.2 3.3 1.4 3.6c.2.2 2.4 3.8 5.9 5.2 2.9 1.1 3.5.9 4.1.9.6-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.1-.3-.2-.7-.4l-2.3-1.1c-.3-.1-.5-.2-.8.2l-1 1.3c-.2.2-.4.2-.7.1-.4-.2-1.5-.6-2.8-1.8-1-.9-1.7-2-1.9-2.4-.2-.3 0-.5.2-.7l.5-.6c.2-.2.2-.4.4-.6.1-.2 0-.5 0-.6l-1-2.4z" fill="#fff"/></svg><span><span>WhatsApp</span><small dir="ltr">+216 29 495 848</small></span></a>
+</div>
+<footer><div class="wrap"><span><b>NEXA BUSINESS</b> · GROUPE NEXA · © 2026</span><a href="https://jlassihaithem10-collab.github.io/synox-app/site/" target="_blank" rel="noopener" style="color:#7fd8ea">SYN0X POS ↗</a><span dir="ltr">Think. Innovate. Build.</span></div></footer>
+
+<script>
+{
+const D=document,R=D.documentElement;R.classList.add('js');
+const ic={
+web:'<rect x="5" y="9" width="38" height="28" rx="4"/><path d="M5 16h38M10 12.5h1M14 12.5h1M18 41h12M24 37v4"/><path d="M33 21l4 4-4 4" stroke="#2563ff"/>',
+erp:'<circle cx="24" cy="24" r="6" stroke="#2563ff"/><circle cx="9" cy="11" r="4"/><circle cx="39" cy="11" r="4"/><circle cx="9" cy="37" r="4"/><circle cx="39" cy="37" r="4"/><path d="M12 14l7 6M36 14l-7 6M12 34l7-6M36 34l-7-6"/>',
+gest:'<rect x="7" y="7" width="34" height="34" rx="4"/><path d="M14 33V25M22 33V17M30 33V21" /><path d="M36 33V13" stroke="#2563ff"/>',
+db:'<ellipse cx="24" cy="11" rx="15" ry="5"/><path d="M9 11v26c0 3 7 5 15 5s15-2 15-5V11M9 24c0 3 7 5 15 5s15-2 15-5"/><path d="M33 33h0" stroke="#2563ff" stroke-width="4"/>',
+ux:'<rect x="6" y="6" width="22" height="36" rx="4"/><path d="M13 36h8"/><path d="M33 12h9M33 20h9M33 28h5"/><circle cx="17" cy="18" r="5" stroke="#2563ff"/>',
+dig:'<path d="M24 5l17 9v20l-17 9-17-9V14z"/><path d="M7 14l17 9 17-9M24 23v20"/><circle cx="24" cy="23" r="3" fill="#2563ff" stroke="#2563ff"/>'};
+const svc=[['web','s1','Applications web et mobiles','s1p',"Sites métiers, portails clients, plateformes SaaS et applications iOS et Android, connectés à vos données."],
+['gest','s2','Logiciels de gestion','s2p',"Stocks, facturation, achats, ventes : des outils sur mesure qui suivent vos vrais processus."],
+['erp','s3','ERP et CRM','s3p',"Centraliser l'activité et la relation client dans un système unique, adapté à votre organisation."],
+['db','s4','Bases de données et cloud','s4p',"Conception, migration et hébergement de vos données, avec sauvegardes et accès maîtrisés."],
+['ux','s5','Design de produits numériques','s5p',"Recherche utilisateur, maquettes et prototypes : des interfaces claires avant la première ligne de code."],
+['dig','s6','Solutions digitales pour entreprises','s6p',"Automatiser les tâches répétitives, connecter vos outils et accompagner votre transformation numérique."]];
+D.getElementById('svc').innerHTML=svc.map((s,i)=>`<article class="cd rv" style="--d:${(i%3)*.1}s"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ic[s[0]]}</svg><h3 data-t="${s[1]}">${s[2]}</h3><p data-t="${s[3]}">${s[4]}</p></article>`).join('');
+
+/* dictionary */
+const T={ar:{yS:'زيارة موقع SYN0X POS',n1:'الخدمات',n2:'SYN0X',n3:'منهجيتنا',n4:'المجموعة',n5:'اتصل بنا',
+h1:'برمجيات تُشغّل مؤسستك.',hp:'تطبيقات ويب وموبايل، ERP و CRM، قواعد بيانات وحلول سحابية: تصمّم NEXA BUSINESS وتطوّر الأدوات الرقمية التي يحتاجها نشاطك، من الفكرة إلى الإطلاق.',b1:'ناقش مشروعك معنا',b2:'اكتشف خدماتنا',
+l1:'قواعد البيانات',l2:'السحابة والربط',l3:'ERP و CRM',l4:'تطبيقات الويب والموبايل',
+sT:'كل ما تحتاجه لرقمنة نشاطك',sP:'فريق واحد يصمّم أدواتك ويطوّرها ويُحسّنها باستمرار، من أول ورشة عمل إلى الدعم بعد الإطلاق.',
+s1:'تطبيقات الويب والموبايل',s1p:'مواقع أعمال، بوابات عملاء، منصات SaaS وتطبيقات iOS و Android متصلة ببياناتك.',s2:'برمجيات التسيير',s2p:'المخزون، الفوترة، المشتريات والمبيعات: أدوات مصمّمة حسب إجراءاتك الفعلية.',s3:'ERP و CRM',s3p:'جمع النشاط وعلاقات العملاء في نظام واحد مُكيّف مع تنظيمك.',s4:'قواعد البيانات والسحابة',s4p:'تصميم بياناتك ونقلها واستضافتها، مع نسخ احتياطية وصلاحيات وصول مضبوطة.',s5:'تصميم المنتجات الرقمية',s5p:'دراسة المستخدمين، نماذج أولية وتصاميم: واجهات واضحة قبل كتابة أول سطر برمجي.',s6:'حلول رقمية للمؤسسات',s6p:'أتمتة المهام المتكررة، ربط أدواتك ومرافقتك في التحول الرقمي.',
+yTag:'المنتج الرئيسي',yW:'مصمَّم لـ',c1:'السناك والفاست فود',c2:'البيتزيريا',c3:'القهاوي والمطاعم',c4:'الأكشاك',yC:'اطلب عرضًا تجريبيًا',wT:'أعمالنا',wP:'سيعرض هذا القسم المشاريع التي أنجزتها NEXA BUSINESS: السياق، الحل المعتمد وما غيّره لكل عميل.',wE:'مشروع قادم',wE2:'دراسة حالة تُنشر بعد موافقة العميل.',wk1:'تطبيق ويب',wk2:'ERP / CRM',wk3:'تطبيق موبايل',wN:'أماكن محجوزة: لن يُعرض أي مشروع قبل اعتماد حالات العملاء.',yT:'SYN0X POS: الكاسة الذكية للمحلات التونسية',yP:'تم تطويره داخل NEXA BUSINESS، وهو برنامج كاشير يخدم على التابلت أو على الكاسة، مصمَّم للمحلات التونسية.',f1:'على التابلت أو الكاسة',f1p:'استعمل الجهاز الذي عندك.',f2:'يخدم بلا إنترنت',f2p:'واصل البيع حتى عندما ينقطع الإنترنت.',f3:'ابتداءً من 1 دينار في النهار',f3p:'سعر في متناول المحلات الصغيرة.',yN:'المعلومات مأخوذة من موقع SYN0X POS. الشاشة المعروضة تجريبية: اضغط على المنتجات لتجربتها.',
+mT:'منهجيتنا في ثلاث مراحل',mP:'شعارنا Think. Innovate. Build. هو أيضًا طريقة عملنا: نفهم قبل أن نصمّم، ونتحقق قبل أن نبني.',m1:'الفهم',m1a:'ورشات عمل مع فرقك',m1b:'تحليل الاحتياجات والإجراءات',m1c:'تحديد النطاق والجدول الزمني والميزانية',m2:'التصميم',m2a:'هندسة تقنية مناسبة',m2b:'نماذج أولية تفاعلية',m2c:'التحقق مع المستخدمين',m3:'التنفيذ',m3a:'تطوير على مراحل قصيرة',m3b:'الاختبار والإطلاق والتكوين',m3c:'الصيانة والتطوير المستمر',
+pT:'التزاماتنا',p1:'حسب الطلب',p1p:'أدوات مبنية حول إجراءاتك، وليس العكس.',p2:'قابل للتطور',p2p:'بنية تنمو مع نمو مؤسستك.',p3:'بيانات محمية',p3p:'نسخ احتياطية، صلاحيات وصول وممارسات أمان سليمة.',p4:'مرافقة',p4p:'تكوين فرقك ودعم بعد التسليم.',
+gT:'علامة من GROUPE NEXA',gP:'NEXA BUSINESS جزء من GROUPE NEXA إلى جانب علامات شقيقة متخصصة. لكل منها مجالها، ومعًا تغطي المسار الرقمي الكامل للمؤسسة.',g1:'برمجيات، تطبيقات، ERP/CRM، بيانات وسحابة.',g2:'هوية بصرية، تصميم، تصوير، فيديو وشبكات اجتماعية.',g3:'تجارة إلكترونية ومنصة متعددة البائعين.',g4:'معدات إعلامية، تركيب، شبكات ودعم.',
+cT:'لنتحدث عن مشروعك.',cP:'صف احتياجك في بضعة أسطر، وسنتواصل معك لنقاش أول وعرض مناسب.',cN:'واتساب: ‎+216 29 495 848. البريد والعنوان الرسمي سيُضافان لاحقًا. هذا النموذج تجريبي ولا يرسل رسائل بعد.',fN:'الاسم الكامل',fC:'المؤسسة',fE:'البريد الإلكتروني',fT:'الهاتف',fB:'احتياجك',fM:'الرسالة',fS:'أرسل الطلب',o1:'تطبيق ويب',o2:'تطبيق موبايل',o3:'ERP / CRM',o4:'برنامج تسيير',o5:'آخر',
+ok:'شكرًا! هذا نموذج تجريبي، لم يتم إرسال أي رسالة.',err:'يرجى إدخال الاسم وبريد إلكتروني صحيح.'},
+en:{yS:'Visit the SYN0X POS site',n1:'Services',n2:'SYN0X',n3:'Method',n4:'Group',n5:'Contact',
+h1:'Software that keeps your business running.',hp:'Web and mobile apps, ERP, CRM, databases and cloud: NEXA BUSINESS designs and builds the digital tools your business needs, from idea to launch.',b1:'Talk about your project',b2:'See our services',
+l1:'Databases',l2:'Cloud and integrations',l3:'ERP and CRM',l4:'Web and mobile apps',
+sT:'Everything you need to take your business digital',sP:'One team to design, build and grow your tools, from the first workshop to support after go-live.',
+s1:'Web and mobile apps',s1p:'Business sites, client portals, SaaS platforms and iOS and Android apps, connected to your data.',s2:'Management software',s2p:'Stock, invoicing, purchasing, sales: custom tools that follow how you really work.',s3:'ERP and CRM',s3p:'Bring operations and customer relationships into one system, shaped to your organisation.',s4:'Databases and cloud',s4p:'Design, migration and hosting of your data, with backups and controlled access.',s5:'Digital product design',s5p:'User research, wireframes and prototypes: clear interfaces before the first line of code.',s6:'Digital solutions for businesses',s6p:'Automate repetitive work, connect your tools and guide your digital transformation.',
+yTag:'Flagship product',yW:'Built for',c1:'Snack bars and fast food',c2:'Pizzerias',c3:'Cafés and restaurants',c4:'Kiosks',yC:'Request a demo',wT:'Our work',wP:'This section will showcase projects delivered by NEXA BUSINESS: the context, the solution and what it changed for each client.',wE:'Upcoming project',wE2:'Case study to be published once the client approves.',wk1:'Web app',wk2:'ERP / CRM',wk3:'Mobile app',wN:'Reserved slots: no project is shown until client case studies are approved.',yT:'SYN0X POS, the smart till for Tunisian shops',yP:'Built within NEXA BUSINESS, SYN0X POS is point-of-sale software that runs on a tablet or a cash register, designed for Tunisian shops.',f1:'On a tablet or a till',f1p:'Use the hardware you already have.',f2:'Works offline',f2p:'Keep selling even when the connection drops.',f3:'From 1 TND a day',f3p:'Affordable pricing for small businesses.',yN:'Details taken from the SYN0X POS website. The screen shown is an illustrative demo: tap the products to try it.',
+mT:'Our method in three steps',mP:'Our signature, Think. Innovate. Build., is also how we work: understand before designing, validate before building.',m1:'Understand',m1a:'Workshops with your teams',m1b:'Needs and process analysis',m1c:'Scope, schedule and budget',m2:'Design',m2a:'The right technical architecture',m2b:'Interactive mock-ups and prototypes',m2c:'Validation with future users',m3:'Deliver',m3a:'Development in short iterations',m3b:'Testing, go-live and training',m3c:'Maintenance and improvements',
+pT:'Our commitments',p1:'Tailor-made',p1p:'Tools built around your processes, not the other way round.',p2:'Scalable',p2p:'An architecture that grows with your company.',p3:'Protected data',p3p:'Backups, access rights and sound security practice.',p4:'Ongoing support',p4p:'Training for your teams and support after delivery.',
+gT:'A GROUPE NEXA brand',gP:'NEXA BUSINESS is part of GROUPE NEXA, alongside specialised sister brands. Each keeps its own craft; together they cover a company\'s whole digital journey.',g1:'Software, apps, ERP/CRM, data and cloud.',g2:'Branding, design, photo, video and social media.',g3:'E-commerce and multi-vendor marketplace.',g4:'IT hardware, installation, networks and support.',
+cT:'Let\'s talk about your project.',cP:'Describe what you need in a few lines and we will get back to you for a first conversation and a tailored proposal.',cN:'WhatsApp: +216 29 495 848. Official email and address to be added. This form is a demo and does not send messages yet.',fN:'Full name',fC:'Company',fE:'Email',fT:'Phone',fB:'What you need',fM:'Message',fS:'Send request',o1:'Web app',o2:'Mobile app',o3:'ERP / CRM',o4:'Management software',o5:'Other',
+ok:'Thank you! This is a demo form: no message was sent.',err:'Please enter your name and a valid email.'}};
+const fr={ok:'Merci ! Formulaire de démonstration : aucun message n\'a été envoyé.',err:'Merci d\'indiquer votre nom et un email valide.'};
+D.querySelectorAll('[data-t]').forEach(e=>fr[e.dataset.t]=e.textContent);
+T.fr=fr;let L='fr';
+const setL=l=>{L=T[l]?l:'fr';R.lang=L;R.dir=L==='ar'?'rtl':'ltr';
+ D.querySelectorAll('[data-t]').forEach(e=>{const v=T[L][e.dataset.t];if(v)e.textContent=v});
+ D.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===L));
+ const ok=D.getElementById('ok');if(ok.classList.contains('show'))ok.textContent=T[L][ok.dataset.k];
+ const M={fr:D.querySelector('meta[name=description]').content,ar:'NEXA BUSINESS، علامة من GROUPE NEXA: تطبيقات ويب وموبايل، برمجيات تسيير، ERP و CRM، قواعد بيانات وسحابة. Think. Innovate. Build.',en:'NEXA BUSINESS, a GROUPE NEXA brand: web and mobile apps, management software, ERP, CRM, databases and cloud. Think. Innovate. Build.'};
+ D.querySelector('meta[name=description]').content=M[L];D.querySelector('meta[property="og:description"]').content=M[L];
+ try{localStorage.setItem('nxl',L)}catch(e){}};
+D.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setL(b.dataset.l)));
+let saved='fr';try{saved=localStorage.getItem('nxl')||'fr'}catch(e){}
+
+/* marquee */
+const mw=['Applications web','Mobile','ERP','CRM','Cloud','Bases de données','UI / UX','POS','SYN0X'];
+D.getElementById('mq').innerHTML=[...mw,...mw].map(w=>`<span>${w}</span>`).join('');
+
+/* hero stack */
+const S=D.getElementById('stk'),a=190,b=95,t=24,cx=300;
+const P=(u,v,lift=0)=>[cx+u*a-v*a,-b+u*b+v*b-lift];
+const poly=p=>p.map(q=>q.join(',')).join(' ');
+const slab=(top)=>`<polygon class="face" points="${poly([[cx-a,0],[cx,b],[cx,b+t],[cx-a,t]])}" fill="#0b2c3a" stroke="#22d3ee" stroke-opacity=".7" stroke-width="1.2"/><polygon class="face" points="${poly([[cx,b],[cx+a,0],[cx+a,t],[cx,b+t]])}" fill="#071f29" stroke="#22d3ee" stroke-opacity=".7" stroke-width="1.2"/><polygon class="face top" points="${poly([[cx,-b],[cx+a,0],[cx,b],[cx-a,0]])}" fill="${top}" stroke="#8be9f7" stroke-width="1.4"/>`;
+const box=(u,v,s,h,c)=>{const p0=P(u,v),p1=P(u+s,v),p2=P(u+s,v+s),p3=P(u,v+s),up=q=>[q[0],q[1]-h];
+ return `<polygon points="${poly([p3,p2,up(p2),up(p3)])}" fill="#0d3343" stroke="#22d3ee" stroke-opacity=".8" stroke-width="1.1"/><polygon points="${poly([p2,p1,up(p1),up(p2)])}" fill="#08222d" stroke="#22d3ee" stroke-opacity=".8" stroke-width="1.1"/><polygon points="${poly([up(p0),up(p1),up(p2),up(p3)])}" fill="${c}" stroke="#7fa6ff" stroke-width="1.1"/>`};
+const deco=[
+ ()=>{let s='';[[.15,.2],[.55,.2],[.15,.6],[.55,.6]].forEach(([u,v],i)=>{const c=P(u+.15,v+.15);s+=`<path d="M${c[0]-28},${c[1]} v-30 a28 12 0 0 0 56 0 v30 a28 12 0 0 1 -56 0z" fill="#0d3343" stroke="#22d3ee" stroke-opacity=".8" stroke-width="1.1"/><ellipse cx="${c[0]}" cy="${c[1]-30}" rx="28" ry="12" fill="${i==3?'#ffb020':'#164a60'}" stroke="#22d3ee" stroke-width="1.2"/>`});return s},
+ ()=>{const n=[[.2,.25],[.5,.15],[.8,.3],[.3,.6],[.65,.6],[.5,.85]].map(([u,v])=>P(u,v));const e=[[0,1],[1,2],[0,3],[1,4],[2,4],[3,4],[3,5],[4,5]];return e.map(([i,j])=>`<line x1="${n[i][0]}" y1="${n[i][1]}" x2="${n[j][0]}" y2="${n[j][1]}" stroke="#22d3ee" stroke-width="1.5" stroke-dasharray="4 4"/>`).join('')+n.map((q,i)=>`<circle cx="${q[0]}" cy="${q[1]}" r="${i==4?10:7}" fill="${i==4?'#2563ff':'#041a23'}" stroke="#7fa6ff" stroke-width="1.5"/>`).join('')},
+ ()=>{let s='';const H=[[18,30,14],[40,22,34],[26,48,20]];for(let j=0;j<3;j++)for(let i=0;i<3;i++)s+=box(.1+i*.28,.1+j*.28,.2,H[j][i],(i==1&&j==1)?'#2563ff':'#164a60');return s},
+ ()=>{const ph=box(.58,.12,.3,10,'#041a23');const w0=P(.08,.1),w1=P(.48,.1);
+  const win=`<polygon points="${poly([[w0[0],w0[1]],[w1[0],w1[1]],[w1[0],w1[1]-80],[w0[0],w0[1]-80]])}" fill="#fff" stroke="#06222e" stroke-width="1.5"/><polygon points="${poly([[w0[0],w0[1]-80],[w1[0],w1[1]-80],[w1[0],w1[1]-66],[w0[0],w0[1]-66]])}" fill="#06222e"/>`+[0,1,2].map(k=>{const x0=w0[0]+12+k*24,y0=w0[1]+(12+k*24)*.5-18;return `<line x1="${x0}" y1="${y0}" x2="${x0}" y2="${y0-30+k*8}" stroke="${['#2563ff','#22d3ee','#ffb020'][k]}" stroke-width="10"/>`}).join('');
+  const c=P(.72,.62);return win+ph+`<rect x="${c[0]-16}" y="${c[1]-64}" width="32" height="56" rx="6" fill="#041a23" stroke="#7fa6ff"/><rect x="${c[0]-12}" y="${c[1]-58}" width="24" height="40" rx="2" fill="#2563ff"/>`}];
+const tops=['url(#gt)','url(#gt)','url(#gt)','url(#gb)'];
+S.innerHTML=`<defs><linearGradient id="gt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#174b61"/><stop offset="1" stop-color="#0b2c3a"/></linearGradient><linearGradient id="gb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563ff"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs><ellipse cx="300" cy="560" rx="230" ry="40" fill="#2563ff" opacity=".18"/>`+
+ tops.map((c,i)=>`<g class="ly" data-i="${i}" style="animation-delay:${.15+i*.18}s"><g>${slab(c)}${deco[i]()}</g></g>`).join('')+
+ [0,1,2].map(k=>`<circle class="pulse" cx="${240+k*60}" cy="540" r="5" fill="#22d3ee" style="animation-delay:${k*1.5}s"/>`).join('');
+const lys=[...S.querySelectorAll('.ly')];let hiI=-1;
+const place=g=>lys.forEach((l,i)=>{l.firstChild.style.transform=`translateY(${440-i*g-(i===hiI?14:0)}px)`});
+let gap=82;place(gap);
+D.querySelectorAll('#lg li').forEach(li=>{li.addEventListener('mouseenter',()=>{hiI=+li.dataset.i;lys.forEach((l,i)=>l.classList.toggle('hi',i===hiI));place(gap)});li.addEventListener('mouseleave',()=>{hiI=-1;lys.forEach(l=>l.classList.remove('hi'));place(gap)})});
+
+/* tilt */
+const stk=D.querySelector('.stack');
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&matchMedia('(pointer:fine)').matches){D.querySelector('.hero').addEventListener('pointermove',e=>{const r=stk.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;S.style.setProperty('--ry',(x*10).toFixed(2)+'deg');S.style.setProperty('--rx',(-y*8).toFixed(2)+'deg')});D.querySelector('.hero').addEventListener('pointerleave',()=>{S.style.setProperty('--ry','0deg');S.style.setProperty('--rx','0deg')})}
+/* orbit */
+const ob=['ALITA PROD','NEXORA','NEXA TECH','NEXA BUSINESS'];
+D.getElementById('spin').innerHTML=ob.map((n,i)=>{const an=i*Math.PI/2-Math.PI/4,x=200+150*Math.cos(an),y=200+150*Math.sin(an),me=n==='NEXA BUSINESS';return `<g><circle cx="${x}" cy="${y}" r="${me?16:11}" fill="${me?'#2563ff':'var(--bg)'}" stroke="${me?'#2563ff':'var(--ink)'}" stroke-width="2"/></g>`}).join('');
+
+/* POS demo */
+const items=[['Café express',2500],['Cappuccino',4000],['Thé à la menthe',2000],['Croissant',1800],['Jus d\'orange',5500],['Gâteau',6000]];
+const fmt=m=>(m/1000).toFixed(3).replace('.',',')+' DT';
+let tk=[[1,2],[3,2],[4,1]];
+const IT=D.getElementById('items'),TK=D.getElementById('tk');
+IT.innerHTML=items.map((it,i)=>`<button type="button" data-i="${i}"><span>${it[0]}</span><b>${fmt(it[1])}</b></button>`).join('');
+const draw=()=>{TK.innerHTML=tk.map(([i,q])=>`<li><span>${q} × ${items[i][0]}</span><span>${fmt(q*items[i][1])}</span></li>`).join('')||'<li><span>Ticket vide</span><span></span></li>';D.getElementById('tot').textContent=fmt(tk.reduce((s,[i,q])=>s+q*items[i][1],0))};
+IT.addEventListener('click',e=>{const bt=e.target.closest('button');if(!bt)return;const i=+bt.dataset.i,f=tk.find(x=>x[0]===i);if(f)f[1]++;else tk.push([i,1]);draw()});
+D.getElementById('clr').addEventListener('click',()=>{tk=[];draw()});
+D.getElementById('pay').addEventListener('click',e=>{if(!tk.length)return;const b=e.currentTarget;b.textContent='Payé ✓';setTimeout(()=>{tk=[];draw();b.textContent='Encaisser'},1200)});
+draw();
+
+/* form */
+D.getElementById('f').addEventListener('submit',e=>{e.preventDefault();const ok=D.getElementById('ok'),n=D.getElementById('fn').value.trim(),m=D.getElementById('fe').value.trim();const good=n&&/^\S+@\S+\.\S+$/.test(m);ok.dataset.k=good?'ok':'err';ok.textContent=T[L][ok.dataset.k];ok.classList.remove('show');void ok.offsetWidth;ok.classList.add('show');if(good)e.target.reset()});
+
+/* menu */
+const nav=D.getElementById('nav'),mb=D.getElementById('menu');
+mb.addEventListener('click',()=>{const o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
+nav.addEventListener('click',e=>{if(e.target.tagName==='A'){nav.classList.remove('open');mb.setAttribute('aria-expanded',false)}});
+
+/* card spotlight */
+D.getElementById('svc').addEventListener('pointermove',e=>{const c=e.target.closest('.cd');if(!c)return;const r=c.getBoundingClientRect();c.style.setProperty('--x',e.clientX-r.left+'px');c.style.setProperty('--y',e.clientY-r.top+'px')});
+
+/* demo preset */
+D.getElementById('demo').addEventListener('click',()=>{const f=D.getElementById('fb');[...f.options].forEach((o,i)=>{if(o.textContent==='SYN0X')f.selectedIndex=i})});
+/* back to top */
+const up=D.getElementById('up');up.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
+/* scrollspy */
+const secs=[...D.querySelectorAll('nav.links a')].map(a=>[a,D.querySelector(a.getAttribute('href'))]).filter(x=>x[1]);
+if('IntersectionObserver' in window){const spy=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting)secs.forEach(([a,sec])=>a.classList.toggle('act',sec===x.target))}),{rootMargin:'-45% 0px -50% 0px'});secs.forEach(x=>spy.observe(x[1]))}
+/* reveal */
+const rvs=D.querySelectorAll('.rv');
+if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12,rootMargin:'0px 0px -6% 0px'});rvs.forEach(r=>io.observe(r))}else rvs.forEach(r=>r.classList.add('in'));
+
+/* scroll effects */
+const pr=D.getElementById('prog'),hd=D.getElementById('hd'),st=D.getElementById('steps'),rl=D.getElementById('rail'),hero=D.querySelector('.hero');
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let tick=false;
+const onS=()=>{tick=false;const y=scrollY,h=D.documentElement.scrollHeight-innerHeight;
+ pr.style.transform=`scaleX(${h>0?y/h:0})`;up.classList.toggle('on',y>900);hd.classList.toggle('on',y>20);
+ if(!still){const p=Math.min(1,Math.max(0,y/(hero.offsetHeight*.7)));const g=82+p*34;if(Math.abs(g-gap)>.5){gap=g;place(gap)}}
+ const r=st.getBoundingClientRect();const q=Math.min(1,Math.max(0,(innerHeight*.75-r.top)/(r.height+innerHeight*.2)));rl.parentElement.style.setProperty('--p',q.toFixed(3))};
+addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(onS)}},{passive:true});
+onS();setL(saved);
+}
+</script>
+</body>
+</html>
